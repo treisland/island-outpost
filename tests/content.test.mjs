@@ -15,7 +15,7 @@ test('deployment explains disabled state and rejects a mismatched domain',()=>{
  assert.throws(()=>execFileSync(process.execPath,[script],{env:{...env,GITHUB_REF:'refs/heads/main',PAGES_DOMAIN:'another.example'},stdio:'pipe'}));
 });
 test('published entries have matching native playback and complete assets',async()=>{
- const {entries}=await loadContent(root);assert.equal(entries.length,4);assert.ok(entries.every(a=>a.slideCount>=6));
+ const {entries}=await loadContent(root);assert.equal(entries.length,5);assert.ok(entries.every(a=>a.slideCount>=6));
 });
 test('metadata rejects URL changes, asset traversal, missing update evidence and unsafe sources',()=>{
  for(const change of [{id:'another-id'},{cover:'../cover.png'},{updated:'2026-11-14'},{sources:[{label:'Unsafe',url:'javascript:alert(1)'}]},{published:'2026-02-30'}])assert.throws(()=>validateArticle({...base,...change},base.id));

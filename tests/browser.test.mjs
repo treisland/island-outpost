@@ -45,7 +45,7 @@ test('read, search, switch themes and play a complete deck without downloading',
   const download=page.waitForEvent('download');await page.getByRole('link',{name:'Download editable JSON'}).click();
   const file=await(await download).path();assert.equal(JSON.parse(await readFile(file,'utf8')).meta.id,'outpost-anatomy-of-a-useful-prompt-v1');
   await page.screenshot({path:'test-results/article-dark.png',fullPage:true});
-  for(const url of ['/','/briefings/','/prompt-lab/','/presentations/','/about/','/prompt-lab/show-then-ask/','/prompt-lab/evaluate-the-answer/','/briefings/when-email-becomes-everyones-dependency/']){
+  for(const url of ['/','/briefings/','/prompt-lab/','/presentations/','/about/','/prompt-lab/show-then-ask/','/prompt-lab/evaluate-the-answer/','/briefings/when-email-becomes-everyones-dependency/','/briefings/eu-ai-act-annex-iii-deadline/']){
    await page.setViewportSize({width:390,height:844});await page.goto(base+url);
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,url+' must not overflow');
   }

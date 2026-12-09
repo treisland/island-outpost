@@ -1,0 +1,87 @@
+{
+  "id": "eu-ai-act-annex-iii-deadline",
+  "status": "published",
+  "section": "briefings",
+  "title": "EU AI Act high-risk deadline: what moved to December 2027",
+  "summary": "The Digital Omnibus on AI postpones Annex III high-risk enforcement to December 2, 2027, while keeping existing bans, transparency rules, and technical requirements intact.",
+  "author": "Island Outpost",
+  "license": "Apache-2.0",
+  "topic": "Governance",
+  "format": "Policy briefing",
+  "tags": [
+    "eu-ai-act",
+    "governance",
+    "compliance"
+  ],
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "snapshot": "Research snapshot: December 9, 2026. Reflects Regulation (EU) 2024/1689 as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Educational briefing, not legal advice.",
+  "minutes": 6,
+  "cover": "cover.png",
+  "deck": "deck.json",
+  "playback": "playback.html",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "What the Digital Omnibus actually changed"
+    },
+    {
+      "type": "paragraph",
+      "text": "Regulation (EU) 2026/1744—known as the Digital Omnibus on AI—entered into force on July 27, 2026. Its most visible change is a 16-month postponement for stand-alone high-risk AI systems listed in Annex III of the EU AI Act, moving their application date from August 2, 2026 to December 2, 2027. High-risk AI embedded as a safety component in regulated products under Annex I (such as medical devices, machinery, or toys) moved from August 2, 2027 to August 2, 2028."
+    },
+    {
+      "type": "callout",
+      "text": "Only the enforcement calendar moved. The underlying Chapter III obligations—risk management, data governance, logging, human oversight, and technical documentation—remain unchanged."
+    },
+    {
+      "type": "heading",
+      "text": "Rules that are already enforceable"
+    },
+    {
+      "type": "paragraph",
+      "text": "The delay does not pause the rest of the AI Act. Article 5 prohibited practices and Article 4 AI literacy duties have applied since February 2, 2025. General-purpose AI (GPAI) model rules have applied since August 2, 2025, and Article 50 transparency obligations—along with market surveillance enforcement powers and Article 99 penalties—took effect on August 2, 2026. On December 2, 2026, transitional Article 50(2) synthetic-content marking duties and two additional Article 5 prohibitions targeting non-consensual intimate media and child sexual abuse material also took effect."
+    },
+    {
+      "type": "heading",
+      "text": "Who Annex III covers—and the Article 6(3) narrow-task rule"
+    },
+    {
+      "type": "paragraph",
+      "text": "High-risk classification depends on a system’s intended purpose rather than its underlying model architecture. Annex III spans eight areas: biometrics, critical infrastructure, education and vocational training, employment and workforce management, access to essential private and public services (including creditworthiness), law enforcement, migration and border control, and the administration of justice and democratic processes. An organization outside the EU is still in scope if its system is placed on the EU market or its outputs are used in the Union."
+    },
+    {
+      "type": "paragraph",
+      "text": "Article 6(3) provides an exception where an Annex III system does not pose a significant risk of harm—for example, when it performs a narrow procedural task or improves a previously completed human activity. However, the provider must document and register that assessment before placing the system on the market."
+    },
+    {
+      "type": "heading",
+      "text": "What engineering and governance teams should build in 2027"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Inventory and classify: map AI systems against the eight Annex III areas and identify whether your organization acts as provider, deployer, or both.",
+        "Embed Chapter III controls early: build automatic event logging (Art. 12), dataset governance (Art. 10), and human-oversight mechanisms (Art. 14) during 2027 development rather than bolting them on before December.",
+        "Prepare documentation and FRIAs: align technical files (Art. 11), instructions for use (Art. 13), and Fundamental Rights Impact Assessments (Art. 27) with qualified legal counsel."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "European Commission: AI Omnibus enters into force",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+    },
+    {
+      "label": "EU AI Act Service Desk: Implementation timeline",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
+    },
+    {
+      "label": "EU AI Act Service Desk: Annex III",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3"
+    },
+    {
+      "label": "Cloud Security Alliance: EU AI Act high-risk deadline pushed to December 2027",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-eu-ai-act-omnibus-vii-deadline-delay-20260/"
+    }
+  ]
+}
