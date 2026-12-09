@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added a dated EU AI Act Annex III & Digital Omnibus briefing with an 8-slide native presentation.
 - Fixed custom 404 assets and navigation at missing nested URLs.
 
 - Added AI Briefings, Prompt Lab, searchable collections, article pages, RSS, and sitemap.
